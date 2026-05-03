@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <link rel="stylesheet" href="c:\Users\hp\Desktop\mechatronics\frequency\style.css">
+</head>
+<body>
+    
+        <div class="section 1">
+            <div class="container1">
+            <div class="left-column">
+               <h2>تخيل خط من عدد لا نهائى من النقاط</h2>
+               <p>مثل عدد نقاط الماء النازله من هذه الحنفيه تكون نقاط كثيره خط يمتد بين نقطتين</p>
+               
+                <button id="r1"> تخيل خط فى شئ ما</button>
+               <button id="r3">ربط خط بخط</button>
+            
+             
+            </div>
+            <div class="right-column">
+                <img  id= "r2" src="data:image/jpeg;base64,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" alt="" >
+            </div>
+        </div>
+
+        
+
+   <div class="section2">
+        <div class="container2">
+            <h3>  لماذا الخط </h3>
+            <p>لان الخط وحدة بناء  تكون  كل شئ</p>
+            
+        <div class="left-square">
+            
+                 <h1></h1>
+                <h4> الزاويه تربط خطيين</h4>
+            <p>اذا  زادت الزاويه بالخط عن صفر يتكون  خط  جديد مرتبط بهذا الخط</p>
+        </div>
+            <div class="center-square">
+                <h1></h1>
+                <h4>ميل الخط </h4>
+            <p>حركة الاشياء لها خطوط بمعاملات تسمى الميل</p></div>
+            <div class="right-square">
+                <h1></h1>
+                <h4>مصفوفة الخطوط</h4>
+            <p>تجمع الخطوط فى صوره واحده يعرف بالمصفوفه</p></div>
+        </div>
+        </div>
+
+
+
+
+        <div class="section3">
+            <div class="container3">
+        <div class="twin">
+            <div class="left-twin">
+                <img src="https://th.bing.com/th/id/OIP.ZSmysttHXGqDmfCQEP1sEgHaFj?w=222&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7">
+            </div>
+            <div class="right-twin"><h2>اكتر من مجرد زاويه</h2>
+            <h3>شوف زاويه صغيره بعد شويه بتفرق قد ايه</h3>
+        <p>لان الخط عدد لا نهائى من النقط عند نقطه ما ارتباطه بزاويه مع عدد لا نهائى اخر من النقط بيفضل يبعد نقاطهم عن بعض</p>
+    <h3>الزاويه بتمثل معامل  بيربط ميل خطيين ببعض</h3>
+<p>كل ما كانت الزاويه اكبر كل ما بعد الخطيين عن بعض اسرع</p>
+<h3>تنظيم حركة القطارات مع الزمن له مصفوفه من الخطوط ومعاملات ميولها معا</h3>
+<p>كلا ما كان زمن القطار اللى بينتظره فى المحطه اكبر كل ما كان فى معامل لميل خطه اعلى  وبتنسيق المواعيد تتكون مصفوفه للقطارات</p>
+</div>
+        </div>
+        </div>
+        </div>
+    
+ <div class="section4">
+        <div class="container4">
+            <div class="frame">
+                <h3>ماذا يمكن ان تقول عن الخطوط</h3>
+            <p>انضم لعالم المعرفه و فكر من جديد </p>
+            
+            <div class="levels1">
+                <h4>الزاويه</h4>
+                <p>رابط بين خطيين</p>
+                <img src="" alt="">
+                <p>"هل جربت صب الماء من وعاء تامل خط الماء "</p>
+            </div>
+             <div class="levels2">
+                <h4>المعامل</h4>
+                <p>ميل الخط </p>
+                <img src="" alt="">
+                <p>"هل تاملت فى الزمن و تاثيره على المواعيد التى لها الخطوط"</p>
+            </div>
+             <div class="levels3">
+                <h4>المصفوفه</h4>
+                <p>برنامج بالخطوط</p>
+                <img src="" alt="">
+                <p>"تامل حكايات الحياه اليوميه كيف يتبع بعضها بعضا بترابط خطوط لها زوج من الميل النابع من الحركه و المعامل النابع من الزمن"</p>
+            </div>
+            </div>
+            
+          </div>
+        </div>   
+            
+            
+           <div class="section5">
+            <div class="container5">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.6a3e280bIrTD4Hll2KXuOgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="زاويه بين خطيين">
+                 <img src="https://th.bing.com/th/id/OIP.AVRHxiWIZ_AgQQzgyFi4SwHaHa?w=157&h=186&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="معامل الخط ">
+                 <img src="https://th.bing.com/th/id/OIP.YMST00YtPZYW5aW_bZ-pVQHaEj?w=308&h=187&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="مصفوفة خطوط">
+                </div>
+           </div>
